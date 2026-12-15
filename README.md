@@ -1,3 +1,2 @@
 # lyricsyt
-/ly play phát nhạc
-/ly 
+/ly để dùng lệnh
